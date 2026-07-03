@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quark Movie Save"
+  short_description: "Save selected movie resources into Quark Drive"
+  default_prompt: "Find and save a movie to my Quark Drive movies folder."
